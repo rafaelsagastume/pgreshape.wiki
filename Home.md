@@ -61,6 +61,11 @@ It helps you to generate an sql script that looks for the dependencies of the ta
 			<td></td>
 		</tr>
 		<tr>
+			<td>Sequence</td>
+			<td>partial</td>
+			<td></td>
+		</tr>
+		<tr>
 			<td>Foreign Key</td>
 			<td>complete</td>
 			<td></td>
@@ -103,6 +108,8 @@ It helps you to generate an sql script that looks for the dependencies of the ta
 ### requirements:
 ```
 $ gcc
+$ cmake
+$ make
 $ postgresql
 $ postgresql-client
 $ postgresql-contrib
@@ -135,4 +142,3 @@ file =
 
 ### example:
 > `pgreshape -c /opt/reshape.conf -s rrhh -t expediente -offset emisor -column nueva -type 'boolean'`
-
